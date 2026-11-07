@@ -7,9 +7,9 @@ function loadUser() {
     const savedUser = localStorage.getItem('currentUser');
     if (savedUser) {
         currentUser = savedUser;
-        console.log('✅ currentUser загружен:', currentUser);
+        console.log(' currentUser загружен:', currentUser);
     } else {
-        console.warn('⚠️ currentUser не найден в localStorage');
+        console.warn(' currentUser не найден в localStorage');
         window.location.href = 'login.html';
     }
 }
@@ -26,13 +26,13 @@ async function loadPosts() {
             ...doc.data()
         }));
         
-        console.log('✅ Постов загружено:', posts.length);
-        console.log('👤 Текущий пользователь:', currentUser);
-        console.log('📝 Посты пользователя:', posts.filter(p => p.author === currentUser));
+        console.log(' Постов загружено:', posts.length);
+        console.log(' Текущий пользователь:', currentUser);
+        console.log(' Посты пользователя:', posts.filter(p => p.author === currentUser));
         
         renderProfilePosts();
     } catch (error) {
-        console.error('❌ Ошибка загрузки постов:', error);
+        console.error(' Ошибка загрузки постов:', error);
     }
 }
 
@@ -54,13 +54,13 @@ function renderProfilePosts() {
     const emptyText = document.getElementById('empty-text');
 
     if (!container) {
-        console.error('❌ Контейнер #profile-feed не найден');
+        console.error(' Контейнер #profile-feed не найден');
         return;
     }
 
     // Фильтруем посты текущего пользователя
     const userPosts = posts.filter(p => p.author === currentUser);
-    console.log('📝 Постов для отображения:', userPosts.length);
+    console.log(' Постов для отображения:', userPosts.length);
 
     // ===== СТАТИСТИКА =====
     const totalPosts = userPosts.length;
