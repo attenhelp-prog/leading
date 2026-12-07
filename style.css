@@ -361,19 +361,10 @@ body {
   stroke: #e0e0e0;
   transition: stroke 0.3s;
 }
-
-.p:hover {
-  transform: scale(1.08);
-  border-color: #ffffff;
-}
 .p:hover svg {
   stroke: #ffffff;
+  transform: scale(0.97);
 }
-
-.p:active {
-  transform: scale(0.92);
-}
-
 .overlay {
   opacity: 0;
   visibility: hidden;
@@ -845,50 +836,6 @@ body {
   50% { transform: rotate(8deg) scale(1.1); opacity: 1; }
   100% { transform: rotate(-8deg) scale(0.9); opacity: 0.6; }
 }
-
-.particles {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  overflow: hidden;
-}
-
-.particle {
-  position: absolute;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.04);
-  animation: particleFloat var(--duration) ease-in-out var(--delay) infinite alternate;
-  will-change: transform, opacity;
-}
-
-.particle:nth-child(1) { width: 12px; height: 12px; top: 10%; left: 5%; --duration: 18s; --delay: 0s; }
-.particle:nth-child(2) { width: 18px; height: 18px; top: 25%; left: 85%; --duration: 22s; --delay: 2s; }
-.particle:nth-child(3) { width: 10px; height: 10px; top: 50%; left: 10%; --duration: 15s; --delay: 4s; }
-.particle:nth-child(4) { width: 16px; height: 16px; top: 70%; left: 90%; --duration: 20s; --delay: 1s; }
-.particle:nth-child(5) { width: 8px; height: 8px; top: 85%; left: 30%; --duration: 25s; --delay: 3s; }
-.particle:nth-child(6) { width: 22px; height: 22px; top: 40%; left: 50%; --duration: 16s; --delay: 5s; }
-.particle:nth-child(7) { width: 14px; height: 14px; top: 15%; left: 60%; --duration: 19s; --delay: 2.5s; }
-.particle:nth-child(8) { width: 10px; height: 10px; top: 60%; left: 20%; --duration: 21s; --delay: 4.5s; }
-.particle:nth-child(9) { width: 20px; height: 20px; top: 5%; left: 40%; --duration: 23s; --delay: 1.5s; }
-.particle:nth-child(10) { width: 12px; height: 12px; top: 80%; left: 70%; --duration: 17s; --delay: 3.5s; }
-
-@keyframes particleFloat {
-  0% { transform: translate(0, 0) scale(1); opacity: 0.1; }
-  100% { transform: translate(var(--tx), var(--ty)) scale(1.6); opacity: 0.3; }
-}
-
-.particle:nth-child(1) { --tx: 50px; --ty: -40px; }
-.particle:nth-child(2) { --tx: -45px; --ty: 35px; }
-.particle:nth-child(3) { --tx: 35px; --ty: -50px; }
-.particle:nth-child(4) { --tx: -50px; --ty: 30px; }
-.particle:nth-child(5) { --tx: 40px; --ty: -35px; }
-.particle:nth-child(6) { --tx: -30px; --ty: 45px; }
-.particle:nth-child(7) { --tx: 45px; --ty: -25px; }
-.particle:nth-child(8) { --tx: -35px; --ty: 40px; }
-.particle:nth-child(9) { --tx: 30px; --ty: -45px; }
-.particle:nth-child(10) { --tx: -40px; --ty: 30px; }
-
 .post-card.highlight {
   border-color: #ffffff !important;
   background: rgba(255, 255, 255, 0.02);

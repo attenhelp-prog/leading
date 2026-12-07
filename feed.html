@@ -4,21 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>attention</title>
-    <!-- Убираем слэш перед названием файла, чтобы путь стал относительным -->
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#fafafa">
+    <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#000000">
+
 
 
 <script>
+    
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            // Регистрируем сервис-воркер с явным указанием пути и области видимости
-            navigator.serviceWorker.register('/leading/sw.js', { scope: '/leading/' })
+            // Относительный путь работает одинаково и в Live Server, и на GitHub Pages
+            navigator.serviceWorker.register('./sw.js')
                 .then(reg => console.log('PWA Service Worker успешно запущен!'))
                 .catch(err => console.log('Ошибка PWA:', err));
         });
     }
 </script>
+
 </head>
 <body> 
     <link rel="stylesheet" href="style.css">
@@ -37,7 +39,7 @@
         <button class="new"  id="addPostBtn">+</button>
     </div>
     <div>
-        <a href="profile1.html">
+        <a href="profile1.html" class="p">
             <button class="p"> 
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
@@ -181,7 +183,7 @@
         </div>
     </div>
 </div>
-<div class="particles">
+<!-- <div class="particles">
     <div class="particle"></div>
     <div class="particle"></div>
     <div class="particle"></div>
@@ -192,7 +194,7 @@
     <div class="particle"></div>
     <div class="particle"></div>
     <div class="particle"></div>
-</div>
+</div> -->
 <!-- <script src="script.js"></script> -->
  <script src="test.js"></script>
 
